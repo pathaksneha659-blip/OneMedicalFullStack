@@ -130,8 +130,8 @@ OneMedical/
 ### 1. Clone & Install Dependencies
 ```bash
 # Clone the repository
-git clone <YOUR_REPO_URL>
-cd OneMedical
+git clone https://github.com/Uditkrpathak/OneMedicalFullStack.git
+cd OneMedicalFullStack
 
 # Install root & workspace dependencies
 npm install
